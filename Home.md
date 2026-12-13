@@ -40,10 +40,10 @@ The project is planned as four tracks. Each major version number is a track with
 
 | Track | Goal | Status |
 |---|---|---|
-| [[1.x Faithful port|Track-1.x-Faithful-Port]] | The original game on modern machines, playing as it did | v1.0 released |
-| [[2.x Modernized port|Track-2.x-Modernized-Port]] | The original's content on a modern design, with its broken mechanics fixed and better ease of use | Planned |
-| [[3.x Lore-friendly expansion|Track-3.x-Lore-Friendly-Expansion]] | New content from official Spelljammer sources, true to the lore and the tabletop game | Future |
-| [[4.x Beyond the tabletop|Track-4.x-Beyond-the-Tabletop]] | Mechanics bound by neither the 1992 game nor the tabletop rules | Future |
+| [1.x Faithful port](Track-1.x-Faithful-Port) | The original game on modern machines, playing as it did | v1.0 released |
+| [2.x Modernized port](Track-2.x-Modernized-Port) | The original's content on a modern design, with its broken mechanics fixed and better ease of use | Planned |
+| [3.x Lore-friendly expansion](Track-3.x-Lore-Friendly-Expansion) | New content from official Spelljammer sources, true to the lore and the tabletop game | Future |
+| [4.x Beyond the tabletop](Track-4.x-Beyond-the-Tabletop) | Mechanics bound by neither the 1992 game nor the tabletop rules | Future |
 
 From 2.x on, the 1992 game is a platform to build on rather than something to preserve. The aim is a computer version of the Spelljammer tabletop game as it could be.
 
